@@ -4,354 +4,6 @@
       "booking/project.json",
       "nx/core/project-json"
     ],
-    "targets": [
-      "booking/eslint.config.mjs",
-      "@nx/eslint/plugin"
-    ],
-    "projectType": [
-      "booking/project.json",
-      "nx/core/project-json"
-    ],
-    "targets.vite:build": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.cache": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.dependsOn": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.inputs": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.outputs": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.cwd": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies.0": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.description": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.example": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.continuous": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.cwd": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies.0": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.description": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.example": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.deprecated": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.continuous": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.cwd": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies.0": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.description": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.example": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.continuous": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.dependsOn": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.cwd": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies.0": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.description": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.example": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.continuous": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.buildTarget": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.spa": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.cache": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.inputs": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.cwd": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.description": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies.0": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.example": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps.dependsOn": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.continuous": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.dependsOn": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.executor": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options.command": [
-      "booking/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
     "name": [
       "booking/project.json",
       "nx/core/project-json"
@@ -364,7 +16,15 @@
       "booking/project.json",
       "nx/core/project-json"
     ],
+    "projectType": [
+      "booking/project.json",
+      "nx/core/project-json"
+    ],
     "tags": [
+      "booking/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
       "booking/project.json",
       "nx/core/project-json"
     ],
@@ -532,14 +192,6 @@
       "booking/project.json",
       "nx/core/project-json"
     ],
-    "targets.lint.inputs": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
-    "targets.lint.parallelism": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
     "targets.build.dependsOn": [
       "nx.json",
       "nx/target-defaults"
@@ -549,6 +201,14 @@
       "nx/target-defaults"
     ],
     "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ]
@@ -558,354 +218,6 @@
       "profile/project.json",
       "nx/core/project-json"
     ],
-    "targets": [
-      "profile/eslint.config.mjs",
-      "@nx/eslint/plugin"
-    ],
-    "projectType": [
-      "profile/project.json",
-      "nx/core/project-json"
-    ],
-    "targets.vite:build": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.cache": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.dependsOn": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.inputs": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.outputs": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.cwd": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies.0": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.description": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.example": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.continuous": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.cwd": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies.0": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.description": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.example": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.deprecated": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.continuous": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.cwd": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies.0": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.description": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.example": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.continuous": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.dependsOn": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.cwd": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies.0": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.description": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.example": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.continuous": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.buildTarget": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.spa": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.cache": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.inputs": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.cwd": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.description": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies.0": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.example": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps.dependsOn": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.continuous": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.dependsOn": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.executor": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options.command": [
-      "profile/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
     "name": [
       "profile/project.json",
       "nx/core/project-json"
@@ -918,7 +230,15 @@
       "profile/project.json",
       "nx/core/project-json"
     ],
+    "projectType": [
+      "profile/project.json",
+      "nx/core/project-json"
+    ],
     "tags": [
+      "profile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
       "profile/project.json",
       "nx/core/project-json"
     ],
@@ -1086,14 +406,6 @@
       "profile/project.json",
       "nx/core/project-json"
     ],
-    "targets.lint.inputs": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
-    "targets.lint.parallelism": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
     "targets.build.dependsOn": [
       "nx.json",
       "nx/target-defaults"
@@ -1103,6 +415,14 @@
       "nx/target-defaults"
     ],
     "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ]
@@ -1112,354 +432,6 @@
       "shell/project.json",
       "nx/core/project-json"
     ],
-    "targets": [
-      "shell/eslint.config.mjs",
-      "@nx/eslint/plugin"
-    ],
-    "projectType": [
-      "shell/project.json",
-      "nx/core/project-json"
-    ],
-    "targets.vite:build": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.cache": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.dependsOn": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.inputs": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.outputs": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.cwd": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.technologies.0": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.description": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:build.metadata.help.example": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.continuous": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.cwd": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.technologies.0": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.description": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.help.example": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:serve.metadata.deprecated": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.continuous": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.cwd": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.technologies.0": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.description": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:dev.metadata.help.example": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.continuous": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.dependsOn": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.cwd": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.technologies.0": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.description": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.vite:preview.metadata.help.example": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.continuous": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.buildTarget": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.serve-static.options.spa": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.cache": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.inputs": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.cwd": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.description": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.technologies.0": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.typecheck.metadata.help.example": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.build-deps.dependsOn": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.continuous": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.dependsOn": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.executor": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
-    "targets.watch-deps.options.command": [
-      "shell/vite.config.ts",
-      "@nx/vite/plugin"
-    ],
     "name": [
       "shell/project.json",
       "nx/core/project-json"
@@ -1472,7 +444,15 @@
       "shell/project.json",
       "nx/core/project-json"
     ],
+    "projectType": [
+      "shell/project.json",
+      "nx/core/project-json"
+    ],
     "tags": [
+      "shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
       "shell/project.json",
       "nx/core/project-json"
     ],
@@ -1640,14 +620,6 @@
       "shell/project.json",
       "nx/core/project-json"
     ],
-    "targets.lint.inputs": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
-    "targets.lint.parallelism": [
-      "nx.json",
-      "nx/target-defaults"
-    ],
     "targets.build.dependsOn": [
       "nx.json",
       "nx/target-defaults"
@@ -1657,6 +629,14 @@
       "nx/target-defaults"
     ],
     "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ]

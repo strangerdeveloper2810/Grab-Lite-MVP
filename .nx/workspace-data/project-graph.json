@@ -5,205 +5,12 @@
       "type": "app",
       "data": {
         "root": "booking",
+        "name": "booking",
+        "$schema": "../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "booking/src",
+        "projectType": "application",
+        "tags": [],
         "targets": {
-          "lint": {
-            "executor": "@nx/eslint:lint",
-            "outputs": [
-              "{options.outputFile}"
-            ],
-            "options": {
-              "lintFilePatterns": [
-                "booking/**/*.{ts,tsx,js,jsx}"
-              ]
-            },
-            "configurations": {},
-            "parallelism": true,
-            "inputs": [
-              "default",
-              "{workspaceRoot}/.eslintrc.json",
-              "{workspaceRoot}/eslint.config.js"
-            ]
-          },
-          "vite:build": {
-            "options": {
-              "cwd": "booking",
-              "command": "vite build"
-            },
-            "cache": true,
-            "dependsOn": [
-              "^vite:build"
-            ],
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "vite"
-                ]
-              }
-            ],
-            "outputs": [
-              "{workspaceRoot}/dist/booking"
-            ],
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Run Vite build",
-              "help": {
-                "command": "pnpm exec vite build --help",
-                "example": {
-                  "options": {
-                    "sourcemap": true,
-                    "manifest": "manifest.json"
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:serve": {
-            "continuous": true,
-            "options": {
-              "cwd": "booking",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              },
-              "deprecated": "Use devTargetName instead. This option will be removed in Nx 22."
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:dev": {
-            "continuous": true,
-            "options": {
-              "cwd": "booking",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:preview": {
-            "continuous": true,
-            "dependsOn": [
-              "vite:build"
-            ],
-            "options": {
-              "cwd": "booking",
-              "command": "vite preview"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Locally preview Vite production build",
-              "help": {
-                "command": "pnpm exec vite preview --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "serve-static": {
-            "continuous": true,
-            "executor": "@nx/web:file-server",
-            "options": {
-              "buildTarget": "vite:build",
-              "spa": true
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "typecheck": {
-            "cache": true,
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "typescript"
-                ]
-              }
-            ],
-            "options": {
-              "cwd": "booking",
-              "command": "tsc --noEmit -p tsconfig.app.json"
-            },
-            "metadata": {
-              "description": "Runs type-checking for the project.",
-              "technologies": [
-                "typescript"
-              ],
-              "help": {
-                "command": "pnpm exec tsc -p tsconfig.app.json --help",
-                "example": {
-                  "options": {
-                    "noEmit": true
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "build-deps": {
-            "dependsOn": [
-              "^build"
-            ],
-            "configurations": {},
-            "options": {},
-            "parallelism": true,
-            "executor": "nx:noop"
-          },
-          "watch-deps": {
-            "continuous": true,
-            "dependsOn": [
-              "build-deps"
-            ],
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "pnpm exec nx watch --projects booking --includeDependentProjects -- pnpm exec nx build-deps booking"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
           "build": {
             "executor": "@nx/vite:build",
             "outputs": [
@@ -268,23 +75,7 @@
             },
             "parallelism": true,
             "continuous": true
-          }
-        },
-        "projectType": "application",
-        "metadata": {},
-        "name": "booking",
-        "$schema": "../node_modules/nx/schemas/project-schema.json",
-        "sourceRoot": "booking/src",
-        "tags": [],
-        "implicitDependencies": []
-      }
-    },
-    "profile": {
-      "name": "profile",
-      "type": "app",
-      "data": {
-        "root": "profile",
-        "targets": {
+          },
           "lint": {
             "executor": "@nx/eslint:lint",
             "outputs": [
@@ -292,7 +83,7 @@
             ],
             "options": {
               "lintFilePatterns": [
-                "profile/**/*.{ts,tsx,js,jsx}"
+                "booking/**/*.{ts,tsx,js,jsx}"
               ]
             },
             "configurations": {},
@@ -302,187 +93,22 @@
               "{workspaceRoot}/.eslintrc.json",
               "{workspaceRoot}/eslint.config.js"
             ]
-          },
-          "vite:build": {
-            "options": {
-              "cwd": "profile",
-              "command": "vite build"
-            },
-            "cache": true,
-            "dependsOn": [
-              "^vite:build"
-            ],
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "vite"
-                ]
-              }
-            ],
-            "outputs": [
-              "{workspaceRoot}/dist/profile"
-            ],
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Run Vite build",
-              "help": {
-                "command": "pnpm exec vite build --help",
-                "example": {
-                  "options": {
-                    "sourcemap": true,
-                    "manifest": "manifest.json"
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:serve": {
-            "continuous": true,
-            "options": {
-              "cwd": "profile",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              },
-              "deprecated": "Use devTargetName instead. This option will be removed in Nx 22."
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:dev": {
-            "continuous": true,
-            "options": {
-              "cwd": "profile",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:preview": {
-            "continuous": true,
-            "dependsOn": [
-              "vite:build"
-            ],
-            "options": {
-              "cwd": "profile",
-              "command": "vite preview"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Locally preview Vite production build",
-              "help": {
-                "command": "pnpm exec vite preview --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "serve-static": {
-            "continuous": true,
-            "executor": "@nx/web:file-server",
-            "options": {
-              "buildTarget": "vite:build",
-              "spa": true
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "typecheck": {
-            "cache": true,
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "typescript"
-                ]
-              }
-            ],
-            "options": {
-              "cwd": "profile",
-              "command": "tsc --noEmit -p tsconfig.app.json"
-            },
-            "metadata": {
-              "description": "Runs type-checking for the project.",
-              "technologies": [
-                "typescript"
-              ],
-              "help": {
-                "command": "pnpm exec tsc -p tsconfig.app.json --help",
-                "example": {
-                  "options": {
-                    "noEmit": true
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "build-deps": {
-            "dependsOn": [
-              "^build"
-            ],
-            "configurations": {},
-            "options": {},
-            "parallelism": true,
-            "executor": "nx:noop"
-          },
-          "watch-deps": {
-            "continuous": true,
-            "dependsOn": [
-              "build-deps"
-            ],
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "pnpm exec nx watch --projects profile --includeDependentProjects -- pnpm exec nx build-deps profile"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "profile": {
+      "name": "profile",
+      "type": "app",
+      "data": {
+        "root": "profile",
+        "name": "profile",
+        "$schema": "../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "profile/src",
+        "projectType": "application",
+        "tags": [],
+        "targets": {
           "build": {
             "executor": "@nx/vite:build",
             "outputs": [
@@ -547,23 +173,7 @@
             },
             "parallelism": true,
             "continuous": true
-          }
-        },
-        "projectType": "application",
-        "metadata": {},
-        "name": "profile",
-        "$schema": "../node_modules/nx/schemas/project-schema.json",
-        "sourceRoot": "profile/src",
-        "tags": [],
-        "implicitDependencies": []
-      }
-    },
-    "shell": {
-      "name": "shell",
-      "type": "app",
-      "data": {
-        "root": "shell",
-        "targets": {
+          },
           "lint": {
             "executor": "@nx/eslint:lint",
             "outputs": [
@@ -571,7 +181,7 @@
             ],
             "options": {
               "lintFilePatterns": [
-                "shell/**/*.{ts,tsx,js,jsx}"
+                "profile/**/*.{ts,tsx,js,jsx}"
               ]
             },
             "configurations": {},
@@ -581,187 +191,22 @@
               "{workspaceRoot}/.eslintrc.json",
               "{workspaceRoot}/eslint.config.js"
             ]
-          },
-          "vite:build": {
-            "options": {
-              "cwd": "shell",
-              "command": "vite build"
-            },
-            "cache": true,
-            "dependsOn": [
-              "^vite:build"
-            ],
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "vite"
-                ]
-              }
-            ],
-            "outputs": [
-              "{workspaceRoot}/dist/shell"
-            ],
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Run Vite build",
-              "help": {
-                "command": "pnpm exec vite build --help",
-                "example": {
-                  "options": {
-                    "sourcemap": true,
-                    "manifest": "manifest.json"
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:serve": {
-            "continuous": true,
-            "options": {
-              "cwd": "shell",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              },
-              "deprecated": "Use devTargetName instead. This option will be removed in Nx 22."
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:dev": {
-            "continuous": true,
-            "options": {
-              "cwd": "shell",
-              "command": "vite"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Starts Vite dev server",
-              "help": {
-                "command": "pnpm exec vite --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "vite:preview": {
-            "continuous": true,
-            "dependsOn": [
-              "vite:build"
-            ],
-            "options": {
-              "cwd": "shell",
-              "command": "vite preview"
-            },
-            "metadata": {
-              "technologies": [
-                "vite"
-              ],
-              "description": "Locally preview Vite production build",
-              "help": {
-                "command": "pnpm exec vite preview --help",
-                "example": {
-                  "options": {
-                    "port": 3000
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "serve-static": {
-            "continuous": true,
-            "executor": "@nx/web:file-server",
-            "options": {
-              "buildTarget": "vite:build",
-              "spa": true
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "typecheck": {
-            "cache": true,
-            "inputs": [
-              "production",
-              "^production",
-              {
-                "externalDependencies": [
-                  "typescript"
-                ]
-              }
-            ],
-            "options": {
-              "cwd": "shell",
-              "command": "tsc --noEmit -p tsconfig.app.json"
-            },
-            "metadata": {
-              "description": "Runs type-checking for the project.",
-              "technologies": [
-                "typescript"
-              ],
-              "help": {
-                "command": "pnpm exec tsc -p tsconfig.app.json --help",
-                "example": {
-                  "options": {
-                    "noEmit": true
-                  }
-                }
-              }
-            },
-            "executor": "nx:run-commands",
-            "configurations": {},
-            "parallelism": true
-          },
-          "build-deps": {
-            "dependsOn": [
-              "^build"
-            ],
-            "configurations": {},
-            "options": {},
-            "parallelism": true,
-            "executor": "nx:noop"
-          },
-          "watch-deps": {
-            "continuous": true,
-            "dependsOn": [
-              "build-deps"
-            ],
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "pnpm exec nx watch --projects shell --includeDependentProjects -- pnpm exec nx build-deps shell"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "shell": {
+      "name": "shell",
+      "type": "app",
+      "data": {
+        "root": "shell",
+        "name": "shell",
+        "$schema": "../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "shell/src",
+        "projectType": "application",
+        "tags": [],
+        "targets": {
           "build": {
             "executor": "@nx/vite:build",
             "outputs": [
@@ -826,14 +271,26 @@
             },
             "parallelism": true,
             "continuous": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "outputs": [
+              "{options.outputFile}"
+            ],
+            "options": {
+              "lintFilePatterns": [
+                "shell/**/*.{ts,tsx,js,jsx}"
+              ]
+            },
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/.eslintrc.json",
+              "{workspaceRoot}/eslint.config.js"
+            ]
           }
         },
-        "projectType": "application",
-        "metadata": {},
-        "name": "shell",
-        "$schema": "../node_modules/nx/schemas/project-schema.json",
-        "sourceRoot": "shell/src",
-        "tags": [],
         "implicitDependencies": []
       }
     }
@@ -39825,6 +39282,55 @@
     ]
   },
   "version": "6.0",
-  "errors": [],
-  "computedAt": 1760904998219
+  "errors": [
+    {
+      "stack": " - Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21\n    Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n        at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n        at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n        at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+      "message": "An error occurred while processing files for the @nx/eslint/plugin plugin\n.\n  - Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.",
+      "errors": [
+        [
+          null,
+          {
+            "stack": "Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+            "message": "Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue."
+          }
+        ]
+      ],
+      "partialResults": [],
+      "name": "AggregateCreateNodesError",
+      "pluginIndex": 0
+    },
+    {
+      "stack": " - Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21\n    Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n        at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n        at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n        at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+      "message": "An error occurred while processing files for the @nx/vite/plugin plugin (Defined at nx.json#plugins[1])\n.\n  - Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.",
+      "errors": [
+        [
+          null,
+          {
+            "stack": "Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+            "message": "Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue."
+          }
+        ]
+      ],
+      "partialResults": [],
+      "name": "AggregateCreateNodesError",
+      "pluginIndex": 1
+    },
+    {
+      "stack": " - Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21\n    Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n        at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n        at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n        at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+      "message": "An error occurred while processing files for the @nx/jest/plugin plugin (Defined at nx.json#plugins[3])\n.\n  - Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.",
+      "errors": [
+        [
+          null,
+          {
+            "stack": "Error: Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue.\n    at DaemonClient.startInBackground (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:502:19)\n    at DaemonClient.sendMessageToDaemon (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/client/client.js:419:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21",
+            "message": "Fatal Error: Something unexpected has occurred. Plugin Workers should not start a new daemon process. Please report this issue."
+          }
+        ]
+      ],
+      "partialResults": [],
+      "name": "AggregateCreateNodesError",
+      "pluginIndex": 3
+    }
+  ],
+  "computedAt": 1760905087690
 }

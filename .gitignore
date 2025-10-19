@@ -6,6 +6,9 @@ node_modules/
 dist/
 build/
 .next/
+.nx/
+._mf__temp/
+.vscode/    
 out/
 
 # Environment variables

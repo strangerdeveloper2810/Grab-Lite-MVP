@@ -22725,3 +22725,559 @@ Time for 'build typescript dependencies' 8.90674200002104
 [NX v21.6.5 Daemon Server] - 2025-10-19T20:16:38.226Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
 [NX v21.6.5 Daemon Server] - 2025-10-19T20:16:38.226Z - Time taken for 'total execution time for createProjectGraph()' 36.92869199998677ms
 [NX v21.6.5 Daemon Server] - 2025-10-19T20:16:39.808Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.075Z - [WATCHER]: README.md was modified
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.076Z - Time taken for 'changed-projects' 0.06846199999563396ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:12.077Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.675Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.675Z - [REQUEST]: README.md
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.675Z - [REQUEST]: 
+Time for 'nx/core/package-json:createNodes' 0.49206300009973347
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.687Z - Time taken for 'hash changed files from watcher' 0.13251100003253669ms
+Time for 'nx/core/project-json:createNodes' 0.30427900003269315
+Time for '@nx/playwright/plugin:createNodes' 4.87467699998524
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.689Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.689Z - Done responding to the client handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.689Z - Handled GLOB. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.689Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.689Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.690Z - Handled HASH_GLOB. Handling time: 0. Response time: 1.
+Time for 'total for sendMessageToDaemon()' 7.670795999933034
+Time for 'deserialize daemon response' 0.018164000008255243
+Time for '@nx/jest/plugin:createNodes' 6.154974999953993
+Time for 'total for sendMessageToDaemon()' 5.085053000017069
+Time for 'deserialize daemon response' 0.010571999941021204
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.691Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.691Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.691Z - Handled HASH_GLOB. Handling time: 1. Response time: 0.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.664207999943756
+Time for '@nx/vite/plugin:createNodes' 15.237080999999307
+Time for 'total for sendMessageToDaemon()' 5.7927960000233725
+Time for 'deserialize daemon response' 0.017710000043734908
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.698Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.698Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.698Z - Handled HASH_GLOB. Handling time: 6. Response time: 0.
+Time for 'total for sendMessageToDaemon()' 9.163398999953642
+Time for 'deserialize daemon response' 0.01563099992927164
+Time for '@nx/eslint/plugin:createNodes' 58.89826799998991
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.753Z - Time taken for 'build-project-configs' 63.56325999996625ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.759Z - Time taken for '@nx/vite/plugin:createDependencies' 10.756182999932207ms
+Time for 'build typescript dependencies' 0.01743099989835173
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.795Z - Wrote project graph cache to /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/.nx/workspace-data/project-graph.json
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.795Z - [SYNC]: collect registered sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.796Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.796Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:13.796Z - Time taken for 'total execution time for createProjectGraph()' 39.228540000040084ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.079Z - [WATCHER]: README.md was modified
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:20.080Z - Time taken for 'changed-projects' 0.05160000000614673ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.281Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.281Z - [REQUEST]: README.md
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.281Z - [REQUEST]: 
+Time for '@nx/playwright/plugin:createNodes' 1.1421649999683723
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.287Z - Time taken for 'hash changed files from watcher' 0.14935600000899285ms
+Time for 'nx/core/package-json:createNodes' 0.4705759999342263
+Time for 'nx/core/project-json:createNodes' 2.6357030000071973
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.290Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.290Z - Done responding to the client handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.290Z - Handled GLOB. Handling time: 2. Response time: 0.
+Time for 'total for sendMessageToDaemon()' 4.661568999988958
+Time for 'deserialize daemon response' 0.022264999919570982
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.291Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.291Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.291Z - Handled HASH_GLOB. Handling time: 0. Response time: 0.
+Time for '@nx/jest/plugin:createNodes' 5.332622000016272
+Time for 'total for sendMessageToDaemon()' 4.323795000091195
+Time for 'deserialize daemon response' 0.010895000072196126
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.294Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.294Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.294Z - Handled HASH_GLOB. Handling time: 3. Response time: 0.
+Time for 'total for sendMessageToDaemon()' 3.4927629999583587
+Time for 'deserialize daemon response' 0.011623000027611852
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 10.399985000025481
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.302Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.302Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.302Z - Handled HASH_GLOB. Handling time: 7. Response time: 0.
+Time for '@nx/vite/plugin:createNodes' 21.522361999959685
+Time for 'total for sendMessageToDaemon()' 13.098057999974117
+Time for 'deserialize daemon response' 0.014428999973461032
+Time for '@nx/eslint/plugin:createNodes' 47.94203600008041
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.347Z - Time taken for 'build-project-configs' 54.00449399999343ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.352Z - Time taken for '@nx/vite/plugin:createDependencies' 9.510708999936469ms
+Time for 'build typescript dependencies' 0.016604000004008412
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.390Z - Wrote project graph cache to /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/.nx/workspace-data/project-graph.json
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.390Z - [SYNC]: collect registered sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.390Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.390Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:23.390Z - Time taken for 'total execution time for createProjectGraph()' 40.271283000009134ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.365Z - Established a connection. Number of open connections: 20
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.365Z - Established a connection. Number of open connections: 21
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.370Z - Closed a connection. Number of open connections: 20
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.370Z - Closed a connection. Number of open connections: 19
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.371Z - Established a connection. Number of open connections: 20
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.371Z - Established a connection. Number of open connections: 21
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.375Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.375Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.375Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.376Z - Time taken for 'total for creating and serializing project graph' 0.28383600001689047ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.376Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.377Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.377Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.378Z - Time taken for 'total for creating and serializing project graph' 0.2275849999859929ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.381Z - Done responding to the client project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.382Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.382Z - Done responding to the client project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.382Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 7.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.390Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.390Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.390Z - Handled PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.390Z - Time taken for 'preTasksExecution' 0.21593900001607835ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.390Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.391Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.391Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.391Z - Time taken for 'preTasksExecution' 0.19674799998756498ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.394Z - Established a connection. Number of open connections: 22
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.403Z - Closed a connection. Number of open connections: 21
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.405Z - Established a connection. Number of open connections: 22
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.407Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.407Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.407Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.408Z - Time taken for 'total for creating and serializing project graph' 0.24857000005431473ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.414Z - Done responding to the client project-graph
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.414Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 7.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.422Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.422Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.422Z - Handled PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.422Z - Time taken for 'preTasksExecution' 0.14725000003818423ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.459Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 5.660933ms - processed 1 tasks (setup: 4.82828ms, parallel_planning: 824.709µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "3456791734013717485" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "16333328008911020861" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "13282672576767674981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 2.597948ms - processed 1 plans (setup: 383.971µs, hashing: 2.211368ms, assembly: 1.182999ms)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.477Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.478Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 6.123622ms - processed 1 tasks (setup: 4.80196ms, parallel_planning: 1.314863ms)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 3.403878ms - processed 1 plans (setup: 445.991µs, hashing: 2.952886ms, assembly: 1.426649ms)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.489Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.490Z - Done responding to the client handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.490Z - Handled HASH_TASKS. Handling time: 18. Response time: 13.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.490Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 6.173015ms - processed 1 tasks (setup: 4.969806ms, parallel_planning: 1.189815ms)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 3.123965ms - processed 1 plans (setup: 407.848µs, hashing: 2.7134ms, assembly: 1.288833ms)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.501Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.501Z - Done responding to the client handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.501Z - Handled HASH_TASKS. Handling time: 11. Response time: 12.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.502Z - Done responding to the client handleHashTasks
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.502Z - Handled HASH_TASKS. Handling time: 11. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.556Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.556Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.556Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.567Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.567Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.567Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.568Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.568Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:24.568Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.977Z - [WATCHER]: README.md was modified
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.977Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.977Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:49.978Z - Time taken for 'changed-projects' 0.05418099998496473ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.078Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.078Z - [REQUEST]: README.md
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.078Z - [REQUEST]: 
+Time for '@nx/playwright/plugin:createNodes' 1.96598300000187
+Time for 'nx/core/package-json:createNodes' 0.5323830000124872
+Time for 'nx/core/project-json:createNodes' 0.3205060000764206
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.088Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.088Z - Done responding to the client handleGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.088Z - Handled GLOB. Handling time: 3. Response time: 0.
+Time for 'total for sendMessageToDaemon()' 4.021640999941155
+Time for 'deserialize daemon response' 0.01882100000511855
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.089Z - Time taken for 'hash changed files from watcher' 0.45572199998423457ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.091Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.091Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.091Z - Handled HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.091Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.092Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.092Z - Handled HASH_GLOB. Handling time: 0. Response time: 1.
+Time for '@nx/jest/plugin:createNodes' 8.881041000015102
+Time for 'total for sendMessageToDaemon()' 7.670319000026211
+Time for 'deserialize daemon response' 0.015943999984301627
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 7.0550650000805035
+Time for '@nx/eslint/plugin:createNodes' 12.225390000035986
+Time for 'total for sendMessageToDaemon()' 3.738664999953471
+Time for 'deserialize daemon response' 0.01216699997894466
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.097Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.097Z - Done responding to the client handleHashMultiGlob
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.097Z - Handled HASH_GLOB. Handling time: 5. Response time: 0.
+Time for '@nx/vite/plugin:createNodes' 20.501803999999538
+Time for 'total for sendMessageToDaemon()' 9.464035999961197
+Time for 'deserialize daemon response' 0.015542000066488981
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.116Z - Time taken for 'build-project-configs' 25.471124000032432ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.123Z - Time taken for '@nx/vite/plugin:createDependencies' 12.216857000021264ms
+Time for 'build typescript dependencies' 0.020214000018313527
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.157Z - Wrote project graph cache to /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/.nx/workspace-data/project-graph.json
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.157Z - [SYNC]: collect registered sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.157Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.157Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:17:50.157Z - Time taken for 'total execution time for createProjectGraph()' 39.53942399995867ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [WATCHER]: .gitignore was modified
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.553Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.554Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.554Z - [REQUEST]: Responding to the client. File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 0)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.556Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 2)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 3)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 4)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 5)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 6)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 7)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.557Z - Done responding to the client File watch changed
+Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+    at _write (node:internal/streams/writable:491:11)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12)
+    at handleResult (/Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/server.js:204:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 8)
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:9
+    at async /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/nx@21.6.5_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_07533d481daa18c42d2f922f0c2e1915/node_modules/nx/src/utils/promised-based-queue.js:19:21 {
+  code: 'ERR_STREAM_DESTROYED'
+}
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Done responding to the client File watch changed
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 5.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 4.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 4.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Time taken for 'changed-projects' 0.035060000023804605ms
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 21
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 20
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 19
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 18
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 17
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.558Z - Closed a connection. Number of open connections: 16
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.559Z - Closed a connection. Number of open connections: 15
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.559Z - Closed a connection. Number of open connections: 14
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.559Z - Closed a connection. Number of open connections: 13
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.559Z - Closed a connection. Number of open connections: 12
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 11
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 10
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 9
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 8
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 7
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 6
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 5
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 4
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 3
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.560Z - Closed a connection. Number of open connections: 0
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.564Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.566Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (outputs)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:04.579Z - Server stopped because: "Stopping the daemon the set of ignored files changed (native)"
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.222Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.228Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.230Z - Established a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.228Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.230Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.232Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.232Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.233Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.233Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.233Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.235Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.235Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.244Z - Established a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.243Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.245Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.246Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.246Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.247Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.247Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.247Z - Established a connection. Number of open connections: 2
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.267Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.268Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (outputs)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.268Z - Server stopped because: "this process is no longer the current daemon (native)"
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.267Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.271Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.287Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.293Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.293Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (outputs)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.294Z - Server stopped because: "this process is no longer the current daemon (native)"
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.297Z - Started listening on: /private/var/folders/j3/bchgm1bd6_39tlm73sk1yq8c0000gn/T/f1ece2e0c7056bf85f0b/d.sock
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.304Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.304Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.305Z - Done responding to the client handleRecordTaskRuns
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.305Z - Handled RECORD_TASK_RUNS. Handling time: 68. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.334Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.335Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.335Z - Closed a connection. Number of open connections: 0
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.340Z - [WATCHER]: Subscribed to changes within: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (native)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.340Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.340Z - Done responding to the client handleRecordTaskRuns
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.341Z - Handled RECORD_TASK_RUNS. Handling time: 91. Response time: 1.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.348Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.351Z - Closed a connection. Number of open connections: 1
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.351Z - Closed a connection. Number of open connections: 0
+Time for 'plugin worker 74112 code loading' 11.645004999999998
+Time for 'plugin worker 74113 code loading' 11.488406000000005
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.513Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+Time for 'plugin worker 74111 code loading' 6.949037000000004
+Time for 'plugin worker 74110 code loading' 25.946198999999993
+Time for 'plugin worker 74118 code loading' 63.26974799999999
+Time for 'plugin worker 74115 code loading' 6.067051000000006
+Time for 'plugin worker 74159 code loading' 21.339821999999998
+Time for 'plugin worker 74166 code loading' 6.222124999999998
+Time for 'plugin worker 74168 code loading' 6.026617999999999
+Time for 'plugin worker 74158 code loading' 19.767586000000023
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.782Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (outputs)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:05.782Z - Server stopped because: "this process is no longer the current daemon (native)"
+Time for 'plugin worker 74172 code loading' 8.901710999999999
+Time for 'plugin worker 74162 code loading' 202.401155
+Time for 'plugin worker 74165 code loading' 11.45211500000002
+Time for 'plugin worker 74161 code loading' 10.054787000000005
+Time for 'plugin worker 74167 code loading' 36.35643400000001
+Time for 'plugin worker 74160 code loading' 92.21174500000001
+Time for 'plugin worker 74171 code loading' 6.1616439999999955
+Time for 'plugin worker 74164 code loading' 6.3880240000000015
+Time for 'plugin worker 74163 code loading' 16.781534000000022
+Time for 'plugin worker 74169 code loading' 108.119493
+Time for 'plugin worker 74170 code loading' 170.46365
+Time for 'plugin worker 74174 code loading' 9.299414999999996
+Time for 'plugin worker 74173 code loading' 9.224347000000023
+Time for 'plugin worker 74176 code loading' 14.185956000000004
+Time for 'plugin worker 74175 code loading' 7.868111999999996
+Time for 'plugin worker 74179 code loading' 23.64478799999999
+Time for 'plugin worker 74177 code loading' 5.708429999999993
+Time for 'plugin worker 74178 code loading' 5.68161400000001
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:07.577Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:07.578Z - [REQUEST]: 
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:07.578Z - [REQUEST]: 
+Time for '@nx/playwright/plugin:createNodes' 1.44748699999991
+Time for '@nx/eslint/plugin:createNodes' 4.453602000000046
+Time for 'nx/core/project-json:createNodes' 0.6330989999999019
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 11.759397000000035
+Time for '@nx/vite/plugin:createNodes' 28.053075000000035
+Time for 'nx/core/package-json:createNodes' 25.34285399999999
+Time for '@nx/jest/plugin:createNodes' 30.106853
+Time for 'build typescript dependencies' 0.15817599999991216
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:07.696Z - Wrote project graph cache to /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/.nx/workspace-data/project-graph.json with errors
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:15.307Z - [WATCHER]: Processing file changes in outputs
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:15.308Z - [WATCHER]: .gitignore was modified
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:15.309Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (sources)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:15.309Z - [WATCHER]: Stopping the watcher for /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx (outputs)
+[NX v21.6.5 Daemon Server] - 2025-10-19T20:18:15.310Z - Server stopped because: "Stopping the daemon the set of ignored files changed (native)"

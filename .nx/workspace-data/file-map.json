@@ -73,52 +73,40 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": ".__mf__temp/booking/localSharedImportMap.js",
-        "hash": "14051390591560149929"
+        "file": "package.json",
+        "hash": "5936304598663758537"
       },
       {
-        "file": ".__mf__temp/profile/localSharedImportMap.js",
-        "hash": "4385058587200896282"
-      },
-      {
-        "file": ".__mf__temp/shell/localSharedImportMap.js",
-        "hash": "17865453459152455534"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "3456791734013717485"
-      },
-      {
-        "file": ".prettierignore",
-        "hash": "14688272390704683536"
-      },
-      {
-        "file": ".prettierrc",
-        "hash": "16267754514737964994"
-      },
-      {
-        "file": "README.md",
-        "hash": "3994740414207810179"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "8944620160701465"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "6870352021923392442"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "9430166341120122740"
+        "file": "tsconfig.base.json",
+        "hash": "6698934574403623409"
       },
       {
         "file": "nx.json",
         "hash": "16333328008911020861"
       },
       {
-        "file": "package.json",
-        "hash": "5936304598663758537"
+        "file": ".gitignore",
+        "hash": "3456791734013717485"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".__mf__temp/shell/localSharedImportMap.js",
+        "hash": "17865453459152455534"
+      },
+      {
+        "file": "tailwind.config.ts",
+        "hash": "3583605558368237624"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "README.md",
+        "hash": "3880653315248684712"
       },
       {
         "file": "pnpm-lock.yaml",
@@ -129,16 +117,28 @@
         "hash": "2811845925925127796"
       },
       {
-        "file": "tailwind.config.ts",
-        "hash": "3583605558368237624"
+        "file": ".__mf__temp/booking/localSharedImportMap.js",
+        "hash": "14051390591560149929"
       },
       {
-        "file": "tsconfig.base.json",
-        "hash": "6698934574403623409"
+        "file": ".__mf__temp/profile/localSharedImportMap.js",
+        "hash": "4385058587200896282"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "8944620160701465"
       },
       {
         "file": "types/global.d.ts",
         "hash": "745081639779332308"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
       }
     ],
     "projectFileMap": {
