@@ -1,0 +1,16 @@
+2:51:36 AM [vite] (client) Forced re-optimization of dependencies
+  ➜  Local:   http://localhost:4201/
+
+warn - Your `content` configuration includes a pattern which looks like it's accidentally matching all of `node_modules` and can cause serious performance issues.
+warn - Pattern: `./apps/**/*.ts`
+warn - See our documentation for recommendations:
+warn - https://tailwindcss.com/docs/content-configuration#pattern-recommendations
+2:52:29 AM [vite] (client) hmr update /src/pages/BookingPage.tsx
+2:52:29 AM [vite] (client) hmr update /src/components/BookingComponents.tsx
+2:53:59 AM [vite] (client) ✨ new dependencies optimized: __mf__virtual/booking__mf_v__runtimeInit__mf_v__.js, __mf__virtual/booking__prebuild__react__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_dom__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_router_mf_2_dom__prebuild__.js
+2:53:59 AM [vite] (client) ✨ optimized dependencies changed. reloading
+2:55:48 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:56:07 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:56:21 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:56:21 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+Watch error: Daemon closed the connection

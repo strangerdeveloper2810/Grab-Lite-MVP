@@ -1,0 +1,32 @@
+2:42:09 AM [vite] (client) Forced re-optimization of dependencies
+  ➜  Local:   http://localhost:4201/
+
+warn - Your `content` configuration includes a pattern which looks like it's accidentally matching all of `node_modules` and can cause serious performance issues.
+warn - Pattern: `./apps/**/*.ts`
+warn - See our documentation for recommendations:
+warn - https://tailwindcss.com/docs/content-configuration#pattern-recommendations
+2:43:22 AM [vite] (client) ✨ new dependencies optimized: __mf__virtual/booking__mf_v__runtimeInit__mf_v__.js, __mf__virtual/booking__prebuild__react__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_dom__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_router_mf_2_dom__prebuild__.js
+2:43:22 AM [vite] (client) ✨ optimized dependencies changed. reloading
+2:43:47 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:43:47 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:43:47 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:43:47 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:44:05 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:49 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:57 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:57 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:48:57 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:50:27 AM [vite] (client) hmr update /src/pages/BookingPage.tsx, /src/styles.css, /src/styles.css?direct
+2:50:39 AM [vite] (client) hmr update /src/pages/BookingPage.tsx, /src/styles.css, /src/styles.css?direct
+2:50:39 AM [vite] (client) hmr update /src/pages/BookingPage.tsx, /src/styles.css, /src/styles.css?direct
+2:51:15 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+2:51:21 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct

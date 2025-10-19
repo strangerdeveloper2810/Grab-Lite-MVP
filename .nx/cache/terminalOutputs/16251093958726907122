@@ -1,0 +1,89 @@
+2:51:36 AM [vite] (client) Forced re-optimization of dependencies
+  ➜  Local:   http://localhost:4200/
+
+warn - Your `content` configuration includes a pattern which looks like it's accidentally matching all of `node_modules` and can cause serious performance issues.
+warn - Pattern: `./apps/**/*.ts`
+warn - See our documentation for recommendations:
+warn - https://tailwindcss.com/docs/content-configuration#pattern-recommendations
+2:53:31 AM [vite] (client) ✨ new dependencies optimized: __mf__virtual/shell__mf_v__runtimeInit__mf_v__.js, __mf__virtual/shell__prebuild__react__prebuild__.js, __mf__virtual/shell__prebuild__react_mf_2_dom__prebuild__.js, __mf__virtual/shell__prebuild__react_mf_2_router_mf_2_dom__prebuild__.js
+2:53:31 AM [vite] (client) ✨ optimized dependencies changed. reloading
+2:55:48 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+2:56:07 AM [vite] (client) hmr update /src/main.tsx, /src/pages/HomePage.tsx, /src/pages/LoginPage.tsx, /src/styles.css?direct, /src/styles.css
+2:56:07 AM [vite] Internal server error: Failed to resolve import "react-error-boundary" from "shell/src/components/MicroFrontends.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/shell/src/components/MicroFrontends.tsx:2:30
+  16 |  }
+  17 |  import { Suspense, lazy } from "react";
+  18 |  import { ErrorBoundary } from "react-error-boundary";
+     |                                 ^
+  19 |  const BookingApp = lazy(_c = () => import("booking/BookingApp"));
+  20 |  _c2 = BookingApp;
+      at TransformPluginContext._formatLog (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31105:43)
+      at TransformPluginContext.error (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31102:14)
+      at normalizeUrl (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29589:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29647:32
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29615:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:30904:14)
+      at async loadAndTransform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:26042:26)
+2:56:07 AM [vite] (client) Pre-transform error: Failed to resolve import "react-error-boundary" from "shell/src/components/MicroFrontends.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/shell/src/components/MicroFrontends.tsx:2:30
+  16 |  }
+  17 |  import { Suspense, lazy } from "react";
+  18 |  import { ErrorBoundary } from "react-error-boundary";
+     |                                 ^
+  19 |  const BookingApp = lazy(_c = () => import("booking/BookingApp"));
+  20 |  _c2 = BookingApp;
+2:56:08 AM [vite] (client) ✨ new dependencies optimized: booking/BookingApp, profile/ProfileApp
+2:56:08 AM [vite] (client) ✨ optimized dependencies changed. reloading
+2:56:08 AM [vite] Internal server error: Failed to resolve import "react-error-boundary" from "shell/src/components/MicroFrontends.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/shell/src/components/MicroFrontends.tsx:2:30
+  16 |  }
+  17 |  import { Suspense, lazy } from "react";
+  18 |  import { ErrorBoundary } from "react-error-boundary";
+     |                                 ^
+  19 |  const BookingApp = lazy(_c = () => import("booking/BookingApp"));
+  20 |  _c2 = BookingApp;
+      at TransformPluginContext._formatLog (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31105:43)
+      at TransformPluginContext.error (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31102:14)
+      at normalizeUrl (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29589:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29647:32
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29615:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:30904:14)
+      at async loadAndTransform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:26042:26)
+2:56:08 AM [vite] (client) Pre-transform error: Failed to resolve import "react-error-boundary" from "shell/src/components/MicroFrontends.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/shell/src/components/MicroFrontends.tsx:2:30
+  16 |  }
+  17 |  import { Suspense, lazy } from "react";
+  18 |  import { ErrorBoundary } from "react-error-boundary";
+     |                                 ^
+  19 |  const BookingApp = lazy(_c = () => import("booking/BookingApp"));
+  20 |  _c2 = BookingApp;
+2:56:21 AM [vite] (client) hmr update /src/main.tsx, /src/styles.css?direct, /src/styles.css
+2:56:21 AM [vite] (client) hmr update /src/main.tsx, /src/styles.css?direct, /src/styles.css
+2:56:21 AM [vite] Internal server error: Failed to resolve import "react-error-boundary" from "shell/src/components/MicroFrontends.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/shell/src/components/MicroFrontends.tsx:2:30
+  16 |  }
+  17 |  import { Suspense, lazy } from "react";
+  18 |  import { ErrorBoundary } from "react-error-boundary";
+     |                                 ^
+  19 |  const BookingApp = lazy(_c = () => import("booking/BookingApp"));
+  20 |  _c2 = BookingApp;
+      at TransformPluginContext._formatLog (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31105:43)
+      at TransformPluginContext.error (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:31102:14)
+      at normalizeUrl (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29589:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29647:32
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:29615:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:30904:14)
+      at async loadAndTransform (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:26042:26)
+      at async viteTransformMiddleware (file:///Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/node_modules/.pnpm/vite@7.1.10_@types+node@22.18.11_jiti@2.4.2_less@4.4.2_sass-embedded@1.93.2_sass@1.93.2_terser@5.44.0_yaml@2.8.1/node_modules/vite/dist/node/chunks/dep-B0GuR2De.js:27117:20)
+Watch error: Daemon closed the connection

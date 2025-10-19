@@ -1,0 +1,9 @@
+{
+  "run": {
+    "command": "nx serve shell",
+    "startTime": "2025-10-19T20:13:54.545Z",
+    "endTime": "2025-10-19T20:14:39.156Z",
+    "inner": false
+  },
+  "tasks": []
+}

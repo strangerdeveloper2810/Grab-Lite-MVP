@@ -1,0 +1,42 @@
+3:02:55 AM [vite] (client) Forced re-optimization of dependencies
+  ➜  Local:   http://localhost:4201/
+3:03:37 AM [vite] booking/vite.config.ts changed, restarting server...
+3:03:38 AM [vite] (client) Forced re-optimization of dependencies
+3:03:38 AM [vite] server restarted.
+3:04:00 AM [vite] booking/vite.config.ts changed, restarting server...
+3:04:00 AM [vite] (client) Forced re-optimization of dependencies
+3:04:00 AM [vite] server restarted.
+3:05:45 AM [vite] (client) ✨ new dependencies optimized: __mf__virtual/booking__mf_v__runtimeInit__mf_v__.js, __mf__virtual/booking__prebuild__react__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_dom__prebuild__.js, __mf__virtual/booking__prebuild__react_mf_2_router_mf_2_dom__prebuild__.js
+3:05:45 AM [vite] (client) ✨ optimized dependencies changed. reloading
+3:06:44 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:07:02 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:07:21 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:07:22 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:07:30 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:07:59 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:08:07 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:08:12 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:08:17 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:08:45 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:08:45 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:08:51 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:09:20 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:09:28 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:09:38 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:09:43 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:10:00 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:10:00 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:10:06 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:10:53 AM [vite] changed tsconfig file detected: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/booking/tsconfig.app.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+3:11:10 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:11:14 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:11:15 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:11:45 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css
+3:11:45 AM [vite] changed tsconfig file detected: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/booking/tsconfig.app.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+3:11:45 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:11:48 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:11:48 AM [vite] (client) hmr update /src/styles.css?direct, /src/styles.css, /src/app/app.tsx
+3:11:52 AM [vite] changed tsconfig file detected: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/booking/tsconfig.app.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+3:13:37 AM [vite] booking/vite.config.ts changed, restarting server...
+3:13:37 AM [vite] (client) Forced re-optimization of dependencies
+3:13:37 AM [vite] server restarted.

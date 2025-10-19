@@ -1,0 +1,680 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.6.5",
+  "pathMappings": {
+    "@api/*": [
+      "libs/api-client/src/*"
+    ],
+    "@entities/*": [
+      "libs/entities/*"
+    ],
+    "@features/*": [
+      "libs/features/*"
+    ],
+    "@kernel/*": [
+      "libs/shared-kernel/src/*"
+    ],
+    "@map/*": [
+      "libs/map-adapter/src/*"
+    ],
+    "@realtime/*": [
+      "libs/realtime/src/*"
+    ],
+    "@tokens/*": [
+      "libs/design-tokens/src/*"
+    ],
+    "@ui": [
+      "libs/ui/src/index.ts"
+    ],
+    "@ui/*": [
+      "libs/ui/src/*"
+    ],
+    "shared-types": [
+      "shared-types/src/index.ts"
+    ],
+    "shared-ui": [
+      "shared-ui/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "vite:build",
+        "testTargetName": "test",
+        "serveTargetName": "vite:serve",
+        "devTargetName": "vite:dev",
+        "previewTargetName": "vite:preview",
+        "serveStaticTargetName": "serve-static",
+        "typecheckTargetName": "typecheck",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/playwright/plugin",
+      "options": {
+        "targetName": "e2e"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".__mf__temp/booking/localSharedImportMap.js",
+        "hash": "14051390591560149929"
+      },
+      {
+        "file": ".__mf__temp/profile/localSharedImportMap.js",
+        "hash": "4385058587200896282"
+      },
+      {
+        "file": ".__mf__temp/shell/localSharedImportMap.js",
+        "hash": "17865453459152455534"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "3456791734013717485"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": "README.md",
+        "hash": "3994740414207810179"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "8944620160701465"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "nx.json",
+        "hash": "16333328008911020861"
+      },
+      {
+        "file": "package.json",
+        "hash": "5936304598663758537"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "13062859586333163117"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "2811845925925127796"
+      },
+      {
+        "file": "tailwind.config.ts",
+        "hash": "3583605558368237624"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "6698934574403623409"
+      },
+      {
+        "file": "types/global.d.ts",
+        "hash": "745081639779332308"
+      }
+    ],
+    "projectFileMap": {
+      "booking": [
+        {
+          "file": "booking/eslint.config.mjs",
+          "hash": "6286113312110665026",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "booking/index.html",
+          "hash": "13621407436950196415"
+        },
+        {
+          "file": "booking/postcss.config.js",
+          "hash": "1886002347757770194"
+        },
+        {
+          "file": "booking/project.json",
+          "hash": "13344156401873347818"
+        },
+        {
+          "file": "booking/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "booking/src/app/app.tsx",
+          "hash": "17863007845760747786",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom",
+            "npm:@tanstack/react-query"
+          ]
+        },
+        {
+          "file": "booking/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "booking/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "booking/src/components/BookingComponents.tsx",
+          "hash": "1166497253872287265",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "booking/src/components/Button.tsx",
+          "hash": "15401391656506987388",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "booking/src/components/Input.tsx",
+          "hash": "10593197256265068339",
+          "deps": [
+            "npm:react",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "booking/src/components/Layout.tsx",
+          "hash": "9015838006317213694",
+          "deps": [
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "booking/src/components/ProtectedRoute.tsx",
+          "hash": "11906583523624637248",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "booking/src/components/QueryProvider.tsx",
+          "hash": "6670952073647805859",
+          "deps": [
+            "npm:@tanstack/react-query",
+            "npm:react"
+          ]
+        },
+        {
+          "file": "booking/src/components/icons.tsx",
+          "hash": "17089068351318628222",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "booking/src/components/index.ts",
+          "hash": "3137424390700019114"
+        },
+        {
+          "file": "booking/src/main.tsx",
+          "hash": "6494962159756833686",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "booking/src/pages/BookingPage.tsx",
+          "hash": "10316286792469397706",
+          "deps": [
+            "npm:react",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "booking/src/pages/index.ts",
+          "hash": "11072441339064399819"
+        },
+        {
+          "file": "booking/src/stores/auth.ts",
+          "hash": "10285610871433801459",
+          "deps": [
+            "npm:zustand"
+          ]
+        },
+        {
+          "file": "booking/src/stores/index.ts",
+          "hash": "12944947553621769289"
+        },
+        {
+          "file": "booking/src/styles.css",
+          "hash": "8108860745002089721"
+        },
+        {
+          "file": "booking/tailwind.config.ts",
+          "hash": "11874843593049562419",
+          "deps": [
+            "npm:tailwindcss"
+          ]
+        },
+        {
+          "file": "booking/tsconfig.app.json",
+          "hash": "6845217801136448423"
+        },
+        {
+          "file": "booking/tsconfig.json",
+          "hash": "47723161924471509"
+        },
+        {
+          "file": "booking/vite.config.ts",
+          "hash": "6733247333506892250",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react",
+            "npm:@nx/vite",
+            "npm:@module-federation/vite"
+          ]
+        }
+      ],
+      "profile": [
+        {
+          "file": "profile/eslint.config.mjs",
+          "hash": "6286113312110665026",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "profile/index.html",
+          "hash": "5022509197350569630"
+        },
+        {
+          "file": "profile/postcss.config.js",
+          "hash": "1886002347757770194"
+        },
+        {
+          "file": "profile/project.json",
+          "hash": "9080177123487679590"
+        },
+        {
+          "file": "profile/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "profile/src/app/app.tsx",
+          "hash": "5238755476128173923",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom",
+            "npm:@tanstack/react-query"
+          ]
+        },
+        {
+          "file": "profile/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "profile/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "profile/src/components/Button.tsx",
+          "hash": "15401391656506987388",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "profile/src/components/Input.tsx",
+          "hash": "10593197256265068339",
+          "deps": [
+            "npm:react",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "profile/src/components/Layout.tsx",
+          "hash": "9015838006317213694",
+          "deps": [
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "profile/src/components/ProfileComponents.tsx",
+          "hash": "8318279472923372221",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "profile/src/components/ProtectedRoute.tsx",
+          "hash": "11906583523624637248",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "profile/src/components/QueryProvider.tsx",
+          "hash": "6670952073647805859",
+          "deps": [
+            "npm:@tanstack/react-query",
+            "npm:react"
+          ]
+        },
+        {
+          "file": "profile/src/components/icons.tsx",
+          "hash": "17089068351318628222",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "profile/src/components/index.ts",
+          "hash": "6560063384390988751"
+        },
+        {
+          "file": "profile/src/main.tsx",
+          "hash": "6494962159756833686",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "profile/src/pages/ProfilePage.tsx",
+          "hash": "2907886547227609315",
+          "deps": [
+            "npm:react",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "profile/src/pages/index.ts",
+          "hash": "1597500951286059307"
+        },
+        {
+          "file": "profile/src/stores/auth.ts",
+          "hash": "10285610871433801459",
+          "deps": [
+            "npm:zustand"
+          ]
+        },
+        {
+          "file": "profile/src/stores/index.ts",
+          "hash": "12944947553621769289"
+        },
+        {
+          "file": "profile/src/styles.css",
+          "hash": "8108860745002089721"
+        },
+        {
+          "file": "profile/tailwind.config.ts",
+          "hash": "11874843593049562419",
+          "deps": [
+            "npm:tailwindcss"
+          ]
+        },
+        {
+          "file": "profile/tsconfig.app.json",
+          "hash": "6845217801136448423"
+        },
+        {
+          "file": "profile/tsconfig.json",
+          "hash": "47723161924471509"
+        },
+        {
+          "file": "profile/vite.config.ts",
+          "hash": "9365283559847018919",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react",
+            "npm:@nx/vite",
+            "npm:@module-federation/vite"
+          ]
+        }
+      ],
+      "shell": [
+        {
+          "file": "shell/eslint.config.mjs",
+          "hash": "6286113312110665026",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "shell/index.html",
+          "hash": "14380390942840309832"
+        },
+        {
+          "file": "shell/postcss.config.js",
+          "hash": "1886002347757770194"
+        },
+        {
+          "file": "shell/project.json",
+          "hash": "2949014012133472827"
+        },
+        {
+          "file": "shell/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "shell/src/app/app.tsx",
+          "hash": "11459428703873593550",
+          "deps": [
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "shell/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "shell/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "shell/src/components/Button.tsx",
+          "hash": "15401391656506987388",
+          "deps": [
+            "npm:react",
+            "npm:class-variance-authority",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "shell/src/components/Input.tsx",
+          "hash": "10593197256265068339",
+          "deps": [
+            "npm:react",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "shell/src/components/Layout.tsx",
+          "hash": "11471532280488585579",
+          "deps": [
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "shell/src/components/MicroFrontends.tsx",
+          "hash": "10746564417200465353",
+          "deps": [
+            "npm:react",
+            "npm:react-error-boundary"
+          ]
+        },
+        {
+          "file": "shell/src/components/ProtectedRoute.tsx",
+          "hash": "11906583523624637248",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "shell/src/components/QueryProvider.tsx",
+          "hash": "6670952073647805859",
+          "deps": [
+            "npm:@tanstack/react-query",
+            "npm:react"
+          ]
+        },
+        {
+          "file": "shell/src/components/icons.tsx",
+          "hash": "17089068351318628222",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "shell/src/components/index.ts",
+          "hash": "1432716453857915095"
+        },
+        {
+          "file": "shell/src/hooks/usePreloadRoutes.ts",
+          "hash": "14146966460262517044",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "shell/src/main.tsx",
+          "hash": "16610517578491603844",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom",
+            "npm:react-hot-toast"
+          ]
+        },
+        {
+          "file": "shell/src/pages/HomePage.tsx",
+          "hash": "10097437130551409828",
+          "deps": [
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "shell/src/pages/LoginPage.tsx",
+          "hash": "4504148922101347237",
+          "deps": [
+            "npm:react-hook-form",
+            "npm:@hookform/resolvers",
+            "npm:zod",
+            "npm:react-router-dom",
+            "npm:react-hot-toast"
+          ]
+        },
+        {
+          "file": "shell/src/pages/index.ts",
+          "hash": "1279387240019811409"
+        },
+        {
+          "file": "shell/src/stores/auth.ts",
+          "hash": "10285610871433801459",
+          "deps": [
+            "npm:zustand"
+          ]
+        },
+        {
+          "file": "shell/src/stores/index.ts",
+          "hash": "12944947553621769289"
+        },
+        {
+          "file": "shell/src/styles.css",
+          "hash": "8108860745002089721"
+        },
+        {
+          "file": "shell/src/utils/dynamicImports.ts",
+          "hash": "18425140738737023086",
+          "deps": [
+            [
+              "npm:@tanstack/react-query",
+              "dynamic"
+            ],
+            [
+              "npm:react-hook-form",
+              "dynamic"
+            ],
+            [
+              "npm:zod",
+              "dynamic"
+            ],
+            [
+              "npm:axios",
+              "dynamic"
+            ],
+            [
+              "npm:date-fns",
+              "dynamic"
+            ],
+            [
+              "npm:lucide-react",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "shell/tailwind.config.ts",
+          "hash": "11874843593049562419",
+          "deps": [
+            "npm:tailwindcss"
+          ]
+        },
+        {
+          "file": "shell/tsconfig.app.json",
+          "hash": "6845217801136448423"
+        },
+        {
+          "file": "shell/tsconfig.json",
+          "hash": "47723161924471509"
+        },
+        {
+          "file": "shell/vite.config.ts",
+          "hash": "9427509793718322214",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react",
+            "npm:@nx/vite",
+            "npm:@module-federation/vite"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "8039885542481121127"
+}

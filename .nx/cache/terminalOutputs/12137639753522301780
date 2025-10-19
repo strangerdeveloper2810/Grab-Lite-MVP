@@ -1,0 +1,40 @@
+3:03:06 AM [vite] (client) Forced re-optimization of dependencies
+  ➜  Local:   http://localhost:4202/
+3:03:37 AM [vite] (client) hmr update /src/styles.css
+3:03:37 AM [vite] profile/vite.config.ts changed, restarting server...
+3:03:38 AM [vite] (client) Forced re-optimization of dependencies
+3:03:38 AM [vite] server restarted.
+3:04:02 AM [vite] profile/vite.config.ts changed, restarting server...
+3:04:02 AM [vite] (client) Forced re-optimization of dependencies
+3:04:02 AM [vite] server restarted.
+3:07:18 AM [vite] (client) ✨ new dependencies optimized: __mf__virtual/profile__mf_v__runtimeInit__mf_v__.js, __mf__virtual/profile__prebuild__react__prebuild__.js, __mf__virtual/profile__prebuild__react_mf_2_dom__prebuild__.js, __mf__virtual/profile__prebuild__react_mf_2_router_mf_2_dom__prebuild__.js
+3:07:18 AM [vite] (client) ✨ optimized dependencies changed. reloading
+3:07:21 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:07:22 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:07:30 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:07:59 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:08:07 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:08:12 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:08:17 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:08:45 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:08:45 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:08:51 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:09:20 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:09:28 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:09:38 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:09:43 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:10:00 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:10:00 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:10:06 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:10:58 AM [vite] changed tsconfig file detected: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/profile/tsconfig.app.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+3:11:10 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:11:10 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:11:15 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:11:45 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:11:45 AM [vite] changed tsconfig file detected: /Users/lowkeydeveloper/Desktop/fe-boilerplate-react-nx/profile/tsconfig.app.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+3:11:45 AM [vite] (client) hmr update /src/app/app.tsx, /src/styles.css, /src/styles.css?direct
+3:11:48 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:11:48 AM [vite] (client) hmr update /src/styles.css, /src/styles.css?direct
+3:13:41 AM [vite] profile/vite.config.ts changed, restarting server...
+3:13:41 AM [vite] (client) Forced re-optimization of dependencies
+3:13:41 AM [vite] server restarted.
